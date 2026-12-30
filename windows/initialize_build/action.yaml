@@ -7,7 +7,7 @@ inputs:
   vs:
     description: 'The Visual Studio version to use.'
     required: false
-    default: '2022'
+    default: '18'
 runs:
   using: 'composite'
   steps:
