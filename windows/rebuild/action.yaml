@@ -10,7 +10,7 @@ inputs:
   extra_flags:
     description: 'Extra flags for msbuild.'
     required: false
-    default: '/distributedFileLogger'
+    default: ''
 runs:
   using: 'composite'
   steps:
