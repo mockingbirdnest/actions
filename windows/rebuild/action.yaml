@@ -16,7 +16,7 @@ runs:
   steps:
     - run: |
         . "$env:GITHUB_ACTION_PATH/parse_msbuild.ps1"
-        $max_cpu_count = [Math]::Ceiling((Get-CimInstance Win32_ComputerSystem).NumberOfLogicalProcessors / 4)
+        $max_cpu_count = [Math]::Ceiling((Get-CimInstance Win32_ComputerSystem).NumberOfLogicalProcessors / 2)
         ls ${{ inputs.solution_glob }} | % {
           &"${{ env.PRINCIPIA_MSBUILD_PATH }}"                `
           /target:"Clean;Build"                               `
