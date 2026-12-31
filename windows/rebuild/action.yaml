@@ -28,6 +28,6 @@ runs:
           /consoleloggerparameters:ShowEventId                `
           ${{ inputs.extra_flags }}                           `
           $_
-          | Parse-MSBuild
+          #| Parse-MSBuild
         }
       shell: pwsh
